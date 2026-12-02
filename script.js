@@ -156,9 +156,15 @@ function detectGesture() {
     }
 
     // ジェスチャーの認識確度を表示する。検出なしの場合は空欄にする。
-    score.textContent = hand
-      ? Math.round(hand.score * 100) + "%"
-      : "";
+    if (hand) {
+      const confidence = Math.round(hand.score * 100);
+      score.textContent = confidence < 80
+        ? `${confidence}%\n⚠️ 認識の信頼度が低いです。手をカメラに近づけて、形をはっきり見せてください。`
+        : `${confidence}%`;
+      score.style.whiteSpace = "pre-line";
+    } else {
+      score.textContent = "";
+    }
 
   }
 
