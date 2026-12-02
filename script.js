@@ -120,35 +120,37 @@ function detectGesture() {
     if (gesture === "Closed_Fist") {
       result.textContent = "✊ グー";
       result.style.color = "blue";
-      result.style.backgroundcolor = "red";
+      result.style.backgroundColor = "red";
     } else if (gesture === "Victory") {
       result.textContent = "✌️ チョキ";
       result.style.color = "red";
-      result.style.backgroundcolor = "green";
+      result.style.backgroundColor = "green";
     } else if (gesture === "Open_Palm") {
       result.textContent = "✋ パー";
       result.style.color = "green";
-      result.style.backgroundcolor = "orange";
+      result.style.backgroundColor = "orange";
     } else if (gesture === "Thumb_Up") {
       result.textContent = "👍 いいね";
       result.style.color = "orange";
-      result.style.backgroundcolor = "lightgreen";
+      result.style.backgroundColor = "lightgreen";
     } else if (gesture === "Thumb_Down") {
       result.textContent = "👎 よくない";
       result.style.color = "lightgreen";
-      result.style.backgroundcolor = "purple";
+      result.style.backgroundColor = "purple";
     } else if (gesture === "Pointing_Up") {
       result.textContent = "☝️ 人差し指";
       result.style.color = "purple";
-      result.style.backgroundcolor = "pink";
+      result.style.backgroundColor = "pink";
     } else if (gesture === "ILoveYou") {
       result.textContent = "🤟 I LOVE YOU";
       result.style.color = "pink";
-      result.style.backgroundcolor = "blue";
+      result.style.backgroundColor = "blue";
     } else if (gesture === "None") {
       result.textContent = "未認識";
     } else {
       result.textContent = gesture;
+      result.style.color = "black";
+      result.style.backgroundColor = "transparent";
     }
 
     // ジェスチャーの認識確度を表示する。検出なしの場合は空欄にする。
