@@ -119,38 +119,38 @@ function detectGesture() {
     // 認識されたジェスチャー名を指定された日本語と絵文字に変換する。
     if (gesture === "Closed_Fist") {
       result.textContent = "✊ グー";
-      result.style.color = "blue";
-      result.style.backgroundColor = "red";
+      result.style.color = "#1e3a8a";
+      result.style.backgroundColor = "#dbeafe";
     } else if (gesture === "Victory") {
       result.textContent = "✌️ チョキ";
-      result.style.color = "red";
-      result.style.backgroundColor = "green";
+      result.style.color = "#9f1239";
+      result.style.backgroundColor = "#ffe4e6";
     } else if (gesture === "Open_Palm") {
       result.textContent = "✋ パー";
-      result.style.color = "green";
-      result.style.backgroundColor = "orange";
+      result.style.color = "#166534";
+      result.style.backgroundColor = "#dcfce7";
     } else if (gesture === "Thumb_Up") {
       result.textContent = "👍 いいね";
-      result.style.color = "orange";
-      result.style.backgroundColor = "lightgreen";
+      result.style.color = "#9a3412";
+      result.style.backgroundColor = "#ffedd5";
     } else if (gesture === "Thumb_Down") {
       result.textContent = "👎 よくない";
-      result.style.color = "lightgreen";
-      result.style.backgroundColor = "purple";
+      result.style.color = "#5b21b6";
+      result.style.backgroundColor = "#ede9fe";
     } else if (gesture === "Pointing_Up") {
       result.textContent = "☝️ 人差し指";
-      result.style.color = "purple";
-      result.style.backgroundColor = "pink";
+      result.style.color = "#86198f";
+      result.style.backgroundColor = "#fae8ff";
     } else if (gesture === "ILoveYou") {
       result.textContent = "🤟 I LOVE YOU";
-      result.style.color = "pink";
-      result.style.backgroundColor = "blue";
+      result.style.color = "#075985";
+      result.style.backgroundColor = "#e0f2fe";
     } else if (gesture === "None") {
       result.textContent = "未認識";
     } else {
       result.textContent = gesture;
-      result.style.color = "black";
-      result.style.backgroundColor = "transparent";
+      result.style.color = "#000000";
+      result.style.backgroundColor = "#ffffff";
     }
 
     // ジェスチャーの認識確度を表示する。検出なしの場合は空欄にする。
