@@ -147,6 +147,8 @@ function detectGesture() {
       result.style.backgroundColor = "#e0f2fe";
     } else if (gesture === "None") {
       result.textContent = "未認識";
+      result.style.color = "#000000";
+      result.style.backgroundColor = "#ffffff";
     } else {
       result.textContent = gesture;
       result.style.color = "#000000";
